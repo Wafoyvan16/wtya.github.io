@@ -28,20 +28,3 @@
   ctftime_url: "https://hack.utt.fr"
   writeup: ""
 
-- name: "DownUnderCTF"
-  date: "2025-09-20"
-  team: "TeamName"
-  format: "Jeopardy"
-  categories: ["crypto", "misc"]
-  rank: "58 / 3100"
-  ctftime_url: "https://ctftime.org/event/0000"
-  writeup: "downunderctf-2025-crypto-lattice"
-
-- name: "ECSC Qualifiers"
-  date: "2025-06-05"
-  team: "TeamName"
-  format: "Jeopardy"
-  categories: ["web", "pwn"]
-  rank: "12 / 400"
-  ctftime_url: "https://ctftime.org/event/0000"
-  writeup: ""
