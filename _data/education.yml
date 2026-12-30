@@ -8,7 +8,10 @@ degrees:
     period: "2022 – 2025"
     detail: "Spécialité sécurité des systèmes de communication. Membre de HackUTT, association de cybersécurité."
 certifications:
+  - "CCNA"
   - "Microsoft SC-401"
   - "CRTOM"
+  - "Junior Penetration Testing (TryHackMe)"
+  - "Sécurité d'Active Directory (LinkedIn Learning)"
   - "CBTeamer et CNPen (The SecOps Group), en cours"
 languages: "Français (natif), anglais courant (C1)"

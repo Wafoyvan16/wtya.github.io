@@ -1,5 +1,5 @@
 name: "Yvan WAFO"
-role: "Ingénieur cybersécurité · CERT / SOC"
+role: "Ingénieur cybersécurité · SOC / CERT"
 tagline: "Détection, réponse à incident et threat intelligence, nourries par une expérience en tests d'intrusion."
 location: "Toulouse, France"
 email: "wafoyvan16@gmail.com"
@@ -21,7 +21,8 @@ stats:
 
 bio: >
   Ingénieur diplômé de l'Université de Technologie de Troyes, avec un master en sécurité des
-  systèmes d'information, je m'oriente vers les métiers du CERT et du SOC. Chez ASEI, j'ai mené
+  systèmes d'information, je vise un poste d'ingénieur
+  cybersécurité en SOC / CERT ou en sécurité des architectures. Chez ASEI, j'ai mené
   l'investigation d'un poste compromis, de l'identification des IoC jusqu'à l'éradication, et je
   durcis Active Directory et Entra ID. J'ai auparavant déployé un SIEM ELK chez Telerys et testé
   la sécurité Wi-Fi et Bluetooth de produits IoT chez Sagemcom.
