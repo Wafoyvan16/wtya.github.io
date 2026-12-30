@@ -170,7 +170,7 @@ ul { margin: 0; padding: 0; list-style: none; }
 /* =========================================================
    Timeline
    ========================================================= */
-.timeline { position: relative; padding-left: 28px; }
+.timeline { position: relative; margin: 0; padding-left: 28px; list-style: none; }
 .timeline::before {
   content: "";
   position: absolute;
@@ -331,4 +331,19 @@ ul { margin: 0; padding: 0; list-style: none; }
   .hero__inner { padding: 64px 20px 48px; }
   .hero__stats { gap: 24px; }
   .ctf-table { display: block; overflow-x: auto; white-space: nowrap; }
+}
+
+/* =========================================================
+   Projets, formation, outils
+   ========================================================= */
+.tools { margin: 14px 0 0; }
+.project + .project { margin-top: 40px; }
+.degrees { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px 40px; }
+.section[id], .footer[id] { scroll-margin-top: 60px; }
+.hero__stat { max-width: 220px; }
+
+@media (max-width: 640px) {
+  .nav__inner { flex-wrap: wrap; gap: 8px 16px; padding: 12px 20px; }
+  .nav__links { flex-wrap: wrap; }
+  .section[id], .footer[id] { scroll-margin-top: 90px; }
 }

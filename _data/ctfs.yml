@@ -1,30 +1,33 @@
-# Liste de tous les CTF joués. Le champ "writeup" doit correspondre au nom
-# de fichier (sans extension) d'un writeup dans _writeups/ s'il existe,
-# sinon laissez-le vide ("").
-- name: "HThe DFIR Report - The DFIR Challenge"
+# Une entrée par CTF joué.
+#   date       : date de début (AAAA-MM-JJ), sert au tri
+#   date_label : date affichée
+#   writeup    : nom de fichier (sans extension) d'un writeup publié dans _writeups/, sinon ""
+- name: "The DFIR Report – The DFIR Challenge"
   date: "2026-09-26"
-  team: "solo"
-  format: "Jeopardy"
-  categories: ["Forensic" ]
-  rank: "---"
-  ctftime_url: "https://ctf.training-thedfirreport.com/"
-  writeup: "---"
-
-- name: "HackTheBox Cyber Apocalypse CTF 2026 The Salt Crown"
-  date: "2026-07-24 -> 2026-07-29"
-  team: "solo"
-  format: "Jeopardy"
-  categories: ["web", "pwn", "crypto", "Coding", "Blockchain", "Cloud", "IA-ML", "ICS", "Forensic", "Hardware", "Secure Coding", "Reversing", "GamePwn", "Quantum" ]
-  rank: "768 ieme"
-  ctftime_url: "https://ctftime.org/event/0000"
-  writeup: "cyber-apocalypse-2026-pwn-baby-rop"
-
-- name: "Time0UTT CTF"
-  date: "2026-06-13 -> 2026-06-14"
+  date_label: "26 sept. 2026"
   team: "Solo"
   format: "Jeopardy"
-  categories: ["web", "forensics", "reverse", "misc", "pwn", "osint", "reseau"]
-  rank: "7/23"
-  ctftime_url: "https://hack.utt.fr"
+  categories: ["forensic"]
+  rank: ""
+  url: "https://ctf.training-thedfirreport.com/"
   writeup: ""
 
+- name: "HackTheBox Cyber Apocalypse 2026 – The Salt Crown"
+  date: "2026-07-24"
+  date_label: "24 – 29 juil. 2026"
+  team: "Solo"
+  format: "Jeopardy"
+  categories: ["web", "pwn", "crypto", "forensic", "reverse", "coding", "blockchain", "cloud", "ia-ml", "ics", "hardware", "secure coding", "gamepwn", "quantum"]
+  rank: "768e"
+  url: "https://www.hackthebox.com/events/cyber-apocalypse"
+  writeup: ""
+
+- name: "Time0UTT CTF"
+  date: "2026-06-13"
+  date_label: "13 – 14 juin 2026"
+  team: "Solo"
+  format: "Jeopardy"
+  categories: ["web", "forensic", "reverse", "misc", "pwn", "osint", "réseau"]
+  rank: "7e / 23"
+  url: "https://hack.utt.fr"
+  writeup: ""

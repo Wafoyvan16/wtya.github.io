@@ -1,28 +1,27 @@
 name: "Yvan WAFO"
-role: "Ingénieur Cybersécurité"
-tagline: "Pentest, CERT et CTF — j'aime casser les choses pour mieux les protéger."
-location: "France"           # TODO: ajustez votre ville si besoin
-email: "wafoyvan16@gmail.com"    # TODO: remplacez par votre vraie adresse
-avatar: "/assets/img/1695037036103.jfif"
-cv_url: "/assets/cv.pdf"     # déposez votre CV dans assets/ et mettez-le à jour
+role: "Ingénieur cybersécurité"
+tagline: "Des tests d'intrusion radio et IoT au durcissement d'Active Directory : j'attaque pour comprendre, puis je sécurise."
+location: "Toulouse, France"
+email: "wafoyvan16@gmail.com"
+avatar: "/assets/img/yvan-wafo.jpg"
+cv_url: ""            # ex. "/assets/cv.pdf" : le bouton CV s'affiche dès que ce champ est rempli
 socials:
-  github: "https://github.com/wafoyvan16"
-  linkedin: "https://www.linkedin.com/in/yvan-arnold-wafo-tchummo-73079a23b"   # TODO: votre lien LinkedIn
-  ctftime: ""                                 # TODO: votre profil CTFtime si vous en avez un
-  twitter: "@turbo_juniors"                # laissez vide si non utilisé
+  github: "https://github.com/Wafoyvan16"
+  linkedin: "https://www.linkedin.com/in/yvan-arnold-wafo-tchummo-73079a23b"
+  ctftime: ""
+  twitter: "https://x.com/turbo_juniors"
 
-# TODO: mettez ces chiffres à jour avec vos vraies stats
 stats:
-  - label: "CTFs joués"
-    value: "7"
-  - label: "Writeups publiés"
-    value: "0"
-  - label: "Plateformes actives"
-    value: "3"
-  - label: "Certifications"
-    value: "0"
+  - value: "3"
+    label: "expériences en cybersécurité"
+  - value: "2"
+    label: "diplômes : ingénieur et master SSI"
+  - value: "7e / 23"
+    label: "Time0UTT CTF 2026, en solo"
 
 bio: >
-  Ingénieur cybersécurité passionné par le pentest, la cryptographie et la défense des infrastructures.
-  Je partage ici mes expériences, mes projets et mes writeups CTF, avec un intérêt
-  particulier pour la sécurité offensive et défensive (pentest, SOC, forensic, OSINT).
+  Ingénieur diplômé de l'Université de Technologie de Troyes, avec un master en sécurité des
+  systèmes d'information, je travaille aujourd'hui à la sécurité du système d'information de
+  l'ASEI : authentification multifacteur, Active Directory et Entra ID, sauvegardes, investigations
+  forensiques. J'ai auparavant testé la sécurité Wi-Fi et Bluetooth de produits IoT chez Sagemcom et
+  déployé une chaîne de détection ELK et Snort chez Telerys.

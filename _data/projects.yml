@@ -1,0 +1,13 @@
+# Ajoutez "url" pour afficher un lien vers le dépôt ou l'article du projet.
+- name: "Simulation d'attaque Active Directory"
+  context: "Projet personnel, 2025"
+  summary: >
+    Lab Active Directory vulnérable inspiré de GOAD, hébergé sur Proxmox : 3 contrôleurs de domaine
+    et 10 postes reproduisant des configurations d'entreprise réalistes.
+  highlights:
+    - "Reconnaissance avec BloodHound."
+    - "Élévation de privilèges par Kerberoasting et abus d'ACL."
+    - "Mouvement latéral par Pass-the-Hash, persistance par Golden Ticket."
+    - "Chaîne d'attaque structurée selon MITRE ATT&CK."
+  tools: ["Proxmox", "GOAD", "BloodHound", "MITRE ATT&CK"]
+  url: ""

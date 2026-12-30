@@ -1,0 +1,15 @@
+degrees:
+  - title: "Master Sécurité des systèmes d'information"
+    school: "Université de Technologie de Troyes"
+    period: "2024 – 2025"
+    detail: "ISO 27001/27005, EBIOS RM, RGPD, gestion des identités, PRA/PCA, réponse sur incident."
+  - title: "Diplôme d'ingénieur Réseaux et télécommunications"
+    school: "Université de Technologie de Troyes"
+    period: "2020 – 2025"
+    detail: "TCP/IP, routage, VPN, IDS/IPS, Active Directory, cloud AWS et Azure."
+certifications:
+  - "CCNA"
+  - "CRTOM"
+  - "Junior Penetration Testing (TryHackMe)"
+  - "Sécuriser Active Directory (Microsoft)"
+languages: "Français (natif), anglais courant (C1)"

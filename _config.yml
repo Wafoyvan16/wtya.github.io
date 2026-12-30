@@ -1,5 +1,8 @@
-title: "Yvan WAFO - Ingenieur Cybersecurite"
-description: "Portfolio, experiences et writeups CTF de Yvan WAFO"
+title: "Yvan WAFO"
+tagline: "Ingénieur cybersécurité"
+description: "Yvan WAFO, ingénieur cybersécurité à Toulouse : tests d'intrusion Wi-Fi et Bluetooth, Active Directory, détection et investigation forensique."
+lang: "fr"
+author: "Yvan WAFO"
 url: "https://wafoyvan16.github.io"
 baseurl: "/wtya.github.io"
 
@@ -19,11 +22,16 @@ collections:
 defaults:
   - scope:
       path: ""
+    values:
+      image: "/assets/img/yvan-wafo.jpg"
+  - scope:
+      path: ""
       type: "writeups"
     values:
       layout: "writeup"
   - scope:
-      path: "articles"
+      path: ""
+      type: "articles"
     values:
       layout: "article"
   - scope:

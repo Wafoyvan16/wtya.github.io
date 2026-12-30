@@ -1,4 +1,5 @@
 ---
+published: false  # exemple : passer à true une fois le contenu réel rédigé
 title: "baby-rop"
 ctf: "HackTheBox Cyber Apocalypse 2026"
 category: "pwn"

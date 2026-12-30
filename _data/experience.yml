@@ -1,39 +1,43 @@
-- role: "Administrateur cybersecurite"
+- role: "Administrateur cybersécurité"
   company: "ASEI"
-  period: "Juin 2026 - present"
-  location: "Toulouse, France"
+  period: "Juin 2026 – aujourd'hui"
+  location: "Toulouse"
   summary: >
-    Dans le cadre du programme CARE Renfort RH Cybersecurite, je contribue au renforcement de la securite du systeme d'information en intervenant sur plusieurs axes strategiques : la resilience et la sauvegarde des donnees,la securisation des acces a distance, ainsi que la protection et la supervision des postes de travail.
+    Renforcement de la sécurité du système d'information dans le cadre du programme CARE :
+    résilience et sauvegarde des données, accès à distance, protection des postes de travail.
   highlights:
-    - "Deploiement et generalisation de l'authentification multifacteur (MFA)."
-    - "Realisation d'audits et de tests de securite du systeme d'information."
-    - "Conception et pilotage de campagnes de sensibilisation au phishing (simulations d'hameconnage)."
-    - "Investigations forensiques sur des postes utilisateurs a la suite d'incidents de securite."
-    - "Analyse et traitement des rapports de securite issus de differents outils (ORADAD, ORADAZ, SILENE, NETIFUL)."
-    - "Elaboration et mise en place d'une strategie de sauvegarde securisee."
-    - "Participation au renforcement continu de la posture de cybersecurite."
+    - "Déploiement et généralisation de l'authentification multifacteur (MFA)."
+    - "Audits de sécurité avec ORADAD, ORADAZ et SILENE, puis application des correctifs."
+    - "Renforcement de la sécurité d'Active Directory et d'Entra ID."
+    - "Investigations forensiques sur des postes utilisateurs à la suite d'incidents."
+    - "Conception et pilotage de campagnes de simulation d'hameçonnage."
+    - "Bilans d'impact sur l'activité (BIA) et stratégie de sauvegarde conforme aux exigences PRA/PCA."
+  tools: ["MFA", "Active Directory", "Entra ID", "ORADAD", "ORADAZ", "SILENE"]
 
-- role: "Stage - Auditeur en test d'intrusion"
-  company: "SAGEMCOM"
-  period: "Fevrier 2025 - Juillet 2025"
-  location: "Bois-Colombes, France"
+- role: "Auditeur en tests d'intrusion (stage)"
+  company: "Sagemcom"
+  period: "Février – juillet 2025"
+  location: "Bois-Colombes"
   summary: >
-    Automatisation des tests d'intrusion au sein du laboratoire de securite, avec de nouveaux tests axes sur la securite des protocoles radio (Wifi,Bluetooth, NFC, Zigbee).
+    Tests d'intrusion sur les protocoles radio de produits IoT et grand public, et automatisation
+    de ces tests au sein du laboratoire de sécurité.
   highlights:
-    - "Tests d'intrusion Wi-Fi (WEP/WPA/WPA3) et Bluetooth (Classic & BLE) sur produits IoT."
-    - "Analyse et exploitation de vulnerabilites sur protocoles radio."
-    - "Integration et automatisation de tests de securite dans l'outil interne test-auto (Python)."
-    - "Developpement de PoC pour FragAttack, KRACK et Dragonblood (WPA3)."
+    - "Tests d'intrusion Wi-Fi (WEP, WPA2, WPA3) et Bluetooth (Classic et BLE)."
+    - "Développement de preuves de concept pour FragAttacks, KRACK et Dragonblood."
+    - "Intégration des tests dans l'outil d'automatisation interne, en Python."
+    - "Restitution aux équipes R&D : rapports et fiches de vulnérabilités."
+  tools: ["Python", "Wi-Fi", "Bluetooth / BLE", "IoT"]
 
-- role: "Stage - Ingenieur SecOps"
+- role: "Ingénieur SecOps (stage)"
   company: "Telerys Communication"
-  period: "Janvier 2024 - Juillet 2024"
-  location: "Courbevoie, France"
+  period: "Janvier – juillet 2024"
+  location: "Courbevoie"
   summary: >
-    Evolution du systeme d'information de Telerys Communication, adressant les besoins des fonctions de l'entreprise (commerce, deploiement, exploitation,production, finance).
+    Mise en place de la détection et sécurisation des flux réseau du système d'information.
   highlights:
-    - "Deploiement et automatisation d'un SIEM ELK et d'un IDS Snort via Ansible."
-    - "Creation de dashboards et d'alertes pour la detection de connexions frauduleuses."
-    - "Mise en place d'un DNSSEC prive et automatisation de la validation SSHFP."
-    - "Securisation des flux reseau (ACLs, bulle d'acces isolee - ufw)."
-    - "Utilisation des pratiques X-Ops : deploiement, environnements, versioning, automatisation."
+    - "Déploiement automatisé d'un SIEM ELK et d'un IDS Snort avec Ansible."
+    - "Création de tableaux de bord et d'alertes pour détecter les connexions frauduleuses."
+    - "Collecte et qualification d'indicateurs de compromission (IOC)."
+    - "Mise en place d'un DNSSEC privé et automatisation de la validation SSHFP."
+    - "Sécurisation des flux réseau : ACL et bulle d'accès isolée (ufw)."
+  tools: ["ELK", "Snort", "Ansible", "DNSSEC", "ufw"]

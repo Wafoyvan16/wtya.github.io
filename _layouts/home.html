@@ -18,8 +18,9 @@ layout: default
     <p class="hero__tagline">{{ p.tagline }}</p>
 
     <div class="hero__cta">
-      <a class="btn btn--primary" href="{{ '/ctf/' | relative_url }}">Voir les CTF & writeups</a>
-      {% if p.cv_url %}<a class="btn btn--ghost" href="{{ p.cv_url | relative_url }}" target="_blank" rel="noopener">Télécharger le CV</a>{% endif %}
+      <a class="btn btn--primary" href="#experience">Voir mon parcours</a>
+      <a class="btn btn--ghost" href="mailto:{{ p.email }}">Me contacter</a>
+      {% if p.cv_url and p.cv_url != "" %}<a class="btn btn--ghost" href="{{ p.cv_url | relative_url }}" target="_blank" rel="noopener">Télécharger le CV</a>{% endif %}
     </div>
 
     <dl class="hero__stats">
@@ -35,7 +36,7 @@ layout: default
 
 <section class="section" id="about">
   <div class="section__inner">
-    <p class="section__hop">01 · about</p>
+    <p class="section__hop">01 · profil</p>
     <p class="about__bio">{{ p.bio }}</p>
 
     <div class="skills">
@@ -53,7 +54,7 @@ layout: default
 
 <section class="section section--alt" id="experience">
   <div class="section__inner">
-    <p class="section__hop">02 · experience</p>
+    <p class="section__hop">02 · expérience</p>
     <ol class="timeline">
       {% for job in site.data.experience %}
       <li class="timeline__item">
@@ -66,6 +67,7 @@ layout: default
           <ul class="timeline__highlights">
             {% for h in job.highlights %}<li>{{ h }}</li>{% endfor %}
           </ul>
+          <p class="tools">{% for t in job.tools %}<span class="pill pill--sm">{{ t }}</span>{% endfor %}</p>
         </div>
       </li>
       {% endfor %}
@@ -73,21 +75,62 @@ layout: default
   </div>
 </section>
 
+<section class="section" id="projets">
+  <div class="section__inner">
+    <p class="section__hop">03 · projets</p>
+    {% for pr in site.data.projects %}
+    <article class="project">
+      <p class="timeline__period">{{ pr.context }}</p>
+      <h3 class="timeline__role">{% if pr.url and pr.url != "" %}<a href="{{ pr.url }}" target="_blank" rel="noopener">{{ pr.name }}</a>{% else %}{{ pr.name }}{% endif %}</h3>
+      <p class="timeline__summary">{{ pr.summary }}</p>
+      <ul class="timeline__highlights">
+        {% for h in pr.highlights %}<li>{{ h }}</li>{% endfor %}
+      </ul>
+      <p class="tools">{% for t in pr.tools %}<span class="pill pill--sm">{{ t }}</span>{% endfor %}</p>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
+<section class="section section--alt" id="formation">
+  <div class="section__inner">
+    <p class="section__hop">04 · formation et certifications</p>
+    <div class="degrees">
+      {% for d in site.data.education.degrees %}
+      <div>
+        <p class="timeline__period">{{ d.period }}</p>
+        <h3 class="timeline__role">{{ d.title }}</h3>
+        <p class="timeline__company">{{ d.school }}</p>
+        <p>{{ d.detail }}</p>
+      </div>
+      {% endfor %}
+      <div>
+        <h3 class="timeline__role">Certifications et formations</h3>
+        <ul class="skills__list">{% for c in site.data.education.certifications %}<li>{{ c }}</li>{% endfor %}</ul>
+      </div>
+      <div>
+        <h3 class="timeline__role">Langues</h3>
+        <p>{{ site.data.education.languages }}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section" id="ctf-preview">
   <div class="section__inner">
-    <p class="section__hop">03 · ctf récents</p>
+    <p class="section__hop">05 · ctf récents</p>
     <table class="ctf-table ctf-table--compact">
       <thead>
         <tr><th>CTF</th><th>Date</th><th>Catégories</th><th>Résultat</th><th></th></tr>
       </thead>
       <tbody>
-        {% assign recent = site.data.ctfs | sort: "date" | reverse | slice: 0, 4 %}
+        {% assign recent = site.data.ctfs | sort: "date" | reverse | slice: 0, 3 %}
         {% for c in recent %}
         <tr>
           <td>{{ c.name }}</td>
-          <td class="mono">{{ c.date }}</td>
-          <td>{% for cat in c.categories %}<span class="pill pill--sm">{{ cat }}</span>{% endfor %}</td>
-          <td class="mono">{{ c.rank }}</td>
+          <td class="mono">{{ c.date_label | default: c.date }}</td>
+          <td>{% for cat in c.categories limit: 5 %}<span class="pill pill--sm">{{ cat }}</span>{% endfor %}{% if c.categories.size > 5 %}<span class="muted">+{{ c.categories.size | minus: 5 }}</span>{% endif %}</td>
+          <td class="mono">{% if c.rank != "" %}{{ c.rank }}{% else %}—{% endif %}</td>
           <td>
             {% if c.writeup and c.writeup != "" %}
               <a class="link-arrow" href="{{ '/writeups/' | append: c.writeup | append: '/' | relative_url }}">writeup →</a>

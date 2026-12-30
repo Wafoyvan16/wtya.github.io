@@ -7,9 +7,9 @@
     <div class="footer__col footer__links">
       {% if site.data.profile.socials.github %}<a href="{{ site.data.profile.socials.github }}" target="_blank" rel="noopener">GitHub</a>{% endif %}
       {% if site.data.profile.socials.linkedin %}<a href="{{ site.data.profile.socials.linkedin }}" target="_blank" rel="noopener">LinkedIn</a>{% endif %}
-      {% if site.data.profile.socials.ctftime %}<a href="{{ site.data.profile.socials.ctftime }}" target="_blank" rel="noopener">CTFtime</a>{% endif %}
-      {% if site.data.profile.socials.twitter and site.data.profile.socials.twitter != "" %}<a href="{{ site.data.profile.socials.twitter }}" target="_blank" rel="noopener">Twitter</a>{% endif %}
+      {% if site.data.profile.socials.ctftime and site.data.profile.socials.ctftime != "" %}<a href="{{ site.data.profile.socials.ctftime }}" target="_blank" rel="noopener">CTFtime</a>{% endif %}
+      {% if site.data.profile.socials.twitter and site.data.profile.socials.twitter != "" %}<a href="{{ site.data.profile.socials.twitter }}" target="_blank" rel="noopener">X</a>{% endif %}
     </div>
-    <p class="footer__meta">© {{ 'now' | date: "%Y" }} {{ site.data.profile.name }} · build via Jekyll + GitHub Pages</p>
+    <p class="footer__meta">© {{ 'now' | date: "%Y" }} {{ site.data.profile.name }} · site Jekyll hébergé sur GitHub Pages</p>
   </div>
 </footer>

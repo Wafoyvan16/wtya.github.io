@@ -1,4 +1,5 @@
 ---
+published: false  # exemple : passer à true une fois le contenu réel rédigé
 title: "Titre de l'article de recherche"
 date: 2026-08-10
 status: "brouillon"

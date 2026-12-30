@@ -1,8 +1,11 @@
-- category: "Sécurité"
-  items: ["Pentest", "SOC", "SecOps", "CTI", "OSINT", "Forensic"]
+- category: "Sécurité offensive"
+  items: ["Tests d'intrusion Wi-Fi et Bluetooth", "Attaques Active Directory", "Nmap, Nessus, OpenVAS", "OSINT : Shodan, Censys"]
 
-- category: "Technique"
-  items: ["Réseau", "Cryptographie", "Linux", "CTF"]
+- category: "Détection et réponse"
+  items: ["SIEM ELK, IDS Snort", "Investigation forensique", "Qualification d'IOC", "Wireshark"]
 
-- category: "Plateformes CTF"
-  items: ["HackTheBox", "TryHackMe", "Root-Me"]
+- category: "Identités et conformité"
+  items: ["Active Directory, Entra ID", "MFA, SSO", "ISO 27001/27005, EBIOS RM", "PRA/PCA, BIA"]
+
+- category: "Automatisation"
+  items: ["Python, Bash, PowerShell", "Ansible", "Docker, Kubernetes", "Git, Linux"]

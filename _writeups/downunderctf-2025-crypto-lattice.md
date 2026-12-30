@@ -1,4 +1,5 @@
 ---
+published: false  # exemple : passer à true une fois le contenu réel rédigé
 title: "lattice-me-this"
 ctf: "DownUnderCTF 2025"
 category: "crypto"

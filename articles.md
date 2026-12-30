@@ -2,10 +2,10 @@
 layout: page
 title: "Articles de recherche"
 permalink: /articles/
+sitemap: false
 ---
 
-<p class="page__intro">Sujets de recherche en cours ou a venir, sur la
-securite offensive et defensive.</p>
+<p class="page__intro">{% if site.articles.size > 0 %}Mes travaux de recherche en sécurité offensive et défensive.{% else %}Aucun article publié pour le moment.{% endif %}</p>
 
 <div class="article-list">
   {% assign sorted_articles = site.articles | sort: "date" | reverse %}

@@ -4,10 +4,11 @@
       <span class="nav__prompt">$</span> {{ site.data.profile.name | downcase | replace: ' ', '_' }}
     </a>
     <nav class="nav__links">
-      <a href="{{ '/#about' | relative_url }}">about</a>
-      <a href="{{ '/#experience' | relative_url }}">experience</a>
+      <a href="{{ '/#about' | relative_url }}">profil</a>
+      <a href="{{ '/#experience' | relative_url }}">expérience</a>
+      <a href="{{ '/#projets' | relative_url }}">projets</a>
       <a href="{{ '/ctf/' | relative_url }}">ctf</a>
-      <a href="{{ '/articles/' | relative_url }}">articles</a>
+      {% if site.articles.size > 0 %}<a href="{{ '/articles/' | relative_url }}">articles</a>{% endif %}
       <a href="{{ '/#contact' | relative_url }}">contact</a>
     </nav>
   </div>
