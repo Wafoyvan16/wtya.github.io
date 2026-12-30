@@ -1,10 +1,10 @@
 name: "Yvan WAFO"
-role: "Ingénieur cybersécurité"
-tagline: "Des tests d'intrusion radio et IoT au durcissement d'Active Directory : j'attaque pour comprendre, puis je sécurise."
+role: "Ingénieur cybersécurité · CERT / SOC"
+tagline: "Détection, réponse à incident et threat intelligence, nourries par une expérience en tests d'intrusion."
 location: "Toulouse, France"
 email: "wafoyvan16@gmail.com"
 avatar: "/assets/img/yvan-wafo.jpg"
-cv_url: ""            # ex. "/assets/cv.pdf" : le bouton CV s'affiche dès que ce champ est rempli
+cv_url: "/assets/cv.pdf"     # version publique, sans numéro de téléphone
 socials:
   github: "https://github.com/Wafoyvan16"
   linkedin: "https://www.linkedin.com/in/yvan-arnold-wafo-tchummo-73079a23b"
@@ -13,7 +13,7 @@ socials:
 
 stats:
   - value: "3"
-    label: "expériences en cybersécurité"
+    label: "expériences professionnelles en cybersécurité"
   - value: "2"
     label: "diplômes : ingénieur et master SSI"
   - value: "7e / 23"
@@ -21,7 +21,7 @@ stats:
 
 bio: >
   Ingénieur diplômé de l'Université de Technologie de Troyes, avec un master en sécurité des
-  systèmes d'information, je travaille aujourd'hui à la sécurité du système d'information de
-  l'ASEI : authentification multifacteur, Active Directory et Entra ID, sauvegardes, investigations
-  forensiques. J'ai auparavant testé la sécurité Wi-Fi et Bluetooth de produits IoT chez Sagemcom et
-  déployé une chaîne de détection ELK et Snort chez Telerys.
+  systèmes d'information, je m'oriente vers les métiers du CERT et du SOC. Chez ASEI, j'ai mené
+  l'investigation d'un poste compromis, de l'identification des IoC jusqu'à l'éradication, et je
+  durcis Active Directory et Entra ID. J'ai auparavant déployé un SIEM ELK chez Telerys et testé
+  la sécurité Wi-Fi et Bluetooth de produits IoT chez Sagemcom.

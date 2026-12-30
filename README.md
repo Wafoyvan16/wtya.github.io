@@ -2,8 +2,7 @@
 
 Code source de mon portfolio : **https://wafoyvan16.github.io/wtya.github.io/**
 
-On y trouve mon parcours (tests d'intrusion Wi-Fi et Bluetooth, SecOps, administration
-cybersécurité), mes projets, mes certifications et mes résultats de CTF.
+On y trouve mon parcours (réponse à incident, détection, tests d'intrusion), mes projets, mes certifications et mes résultats de CTF.
 
 Site statique construit avec Jekyll, sans framework CSS, et déployé par GitHub Actions.
 

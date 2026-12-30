@@ -1,11 +1,11 @@
-- category: "Sécurité offensive"
-  items: ["Tests d'intrusion Wi-Fi et Bluetooth", "Attaques Active Directory", "Nmap, Nessus, OpenVAS", "OSINT : Shodan, Censys"]
+- category: "Réponse à incident"
+  items: ["Investigation d'alertes", "Analyse mémoire", "Qualification de criticité", "Analyse de malwares (Ghidra)"]
 
-- category: "Détection et réponse"
-  items: ["SIEM ELK, IDS Snort", "Investigation forensique", "Qualification d'IOC", "Wireshark"]
+- category: "Détection et CTI"
+  items: ["SIEM ELK", "OpenCTI, MITRE ATT&CK", "IoC et TTP", "OSINT, Shodan"]
 
-- category: "Identités et conformité"
-  items: ["Active Directory, Entra ID", "MFA, SSO", "ISO 27001/27005, EBIOS RM", "PRA/PCA, BIA"]
+- category: "Réseau et systèmes"
+  items: ["Wireshark, Scapy", "pfSense, Fortinet, Sophos", "Active Directory, Entra ID", "Azure, AWS"]
 
-- category: "Automatisation"
-  items: ["Python, Bash, PowerShell", "Ansible", "Docker, Kubernetes", "Git, Linux"]
+- category: "Développement et référentiels"
+  items: ["Python, Bash, C, Go", "Ansible, Docker, GitLab CI", "Metasploit, Burp Suite", "ISO 27001, NIS2, NIST"]

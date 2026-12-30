@@ -337,7 +337,6 @@ ul { margin: 0; padding: 0; list-style: none; }
    Projets, formation, outils
    ========================================================= */
 .tools { margin: 14px 0 0; }
-.project + .project { margin-top: 40px; }
 .degrees { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 32px 40px; }
 .section[id], .footer[id] { scroll-margin-top: 60px; }
 .hero__stat { max-width: 220px; }

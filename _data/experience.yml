@@ -3,41 +3,50 @@
   period: "Juin 2026 – aujourd'hui"
   location: "Toulouse"
   summary: >
-    Renforcement de la sécurité du système d'information dans le cadre du programme CARE :
-    résilience et sauvegarde des données, accès à distance, protection des postes de travail.
+    Réponse à incident, gestion des vulnérabilités et durcissement du système d'information, dans
+    le cadre du programme CaRE.
   highlights:
-    - "Déploiement et généralisation de l'authentification multifacteur (MFA)."
-    - "Audits de sécurité avec ORADAD, ORADAZ et SILENE, puis application des correctifs."
-    - "Renforcement de la sécurité d'Active Directory et d'Entra ID."
-    - "Investigations forensiques sur des postes utilisateurs à la suite d'incidents."
-    - "Conception et pilotage de campagnes de simulation d'hameçonnage."
-    - "Bilans d'impact sur l'activité (BIA) et stratégie de sauvegarde conforme aux exigences PRA/PCA."
-  tools: ["MFA", "Active Directory", "Entra ID", "ORADAD", "ORADAZ", "SILENE"]
+    - "Investigation forensique d'un poste compromis par un infostealer : analyse, identification des IoC et des TTP, éradication."
+    - "Mise en place d'un scanner de vulnérabilités : qualification de la criticité, priorisation, affectation."
+    - "Audit d'Active Directory et d'Entra ID, puis application des correctifs de durcissement."
+    - "Déploiement et supervision d'une solution d'authentification multifacteur (MFA)."
+    - "Politique de sauvegarde (architecture 3-2-1) et matrice de flux."
+    - "Tests PCA/PRA, exercices de crise et campagnes de sensibilisation."
+  tools: ["Forensique", "IoC / TTP", "CVE", "Active Directory", "Entra ID", "MFA"]
 
 - role: "Auditeur en tests d'intrusion (stage)"
   company: "Sagemcom"
   period: "Février – juillet 2025"
   location: "Bois-Colombes"
   summary: >
-    Tests d'intrusion sur les protocoles radio de produits IoT et grand public, et automatisation
-    de ces tests au sein du laboratoire de sécurité.
+    Analyse de la sécurité des protocoles sans fil (Wi-Fi, Bluetooth, Zigbee) de produits IoT et
+    grand public.
   highlights:
-    - "Tests d'intrusion Wi-Fi (WEP, WPA2, WPA3) et Bluetooth (Classic et BLE)."
-    - "Développement de preuves de concept pour FragAttacks, KRACK et Dragonblood."
-    - "Intégration des tests dans l'outil d'automatisation interne, en Python."
-    - "Restitution aux équipes R&D : rapports et fiches de vulnérabilités."
-  tools: ["Python", "Wi-Fi", "Bluetooth / BLE", "IoT"]
+    - "Reproduction d'attaques Wi-Fi WPA2/WPA3 (FragAttacks, KRACK, PMKID) et Bluetooth (sniffing GATT)."
+    - "Développement de scripts d'attaque et d'analyse en Python, tests automatisés avec Pytest."
+    - "Recherche de vulnérabilités par fuzzing."
+    - "Rapports techniques et recommandations aux équipes de développement."
+  tools: ["Python", "Pytest", "Wi-Fi", "Bluetooth / BLE", "Fuzzing"]
 
-- role: "Ingénieur SecOps (stage)"
+- role: "Ingénieur SecOps, SIEM, détection et CTI (stage)"
   company: "Telerys Communication"
   period: "Janvier – juillet 2024"
   location: "Courbevoie"
   summary: >
     Mise en place de la détection et sécurisation des flux réseau du système d'information.
   highlights:
-    - "Déploiement automatisé d'un SIEM ELK et d'un IDS Snort avec Ansible."
-    - "Création de tableaux de bord et d'alertes pour détecter les connexions frauduleuses."
-    - "Collecte et qualification d'indicateurs de compromission (IOC)."
-    - "Mise en place d'un DNSSEC privé et automatisation de la validation SSHFP."
-    - "Sécurisation des flux réseau : ACL et bulle d'accès isolée (ufw)."
-  tools: ["ELK", "Snort", "Ansible", "DNSSEC", "ufw"]
+    - "Déploiement d'un SIEM ELK avec Ansible : choix de la solution, installation, centralisation des journaux de connexion."
+    - "Création de tableaux de bord et d'indicateurs de détection sur les connexions."
+    - "Mise en place de DNSSEC avec signature de zones privées."
+    - "Configuration d'un pare-feu pfSense : filtrage des flux et QoS."
+  tools: ["ELK", "Ansible", "pfSense", "DNSSEC"]
+
+- role: "Administrateur système et sécurité (bénévole)"
+  company: "The Star Life"
+  period: "Depuis janvier 2026"
+  location: "À distance"
+  summary: >
+    Administration d'une infrastructure VPS et on-premise.
+  highlights:
+    - "Services Docker, reverse proxy Nginx et authentification unique avec Authentik."
+  tools: ["Docker", "Nginx", "Authentik"]

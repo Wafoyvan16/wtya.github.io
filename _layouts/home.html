@@ -78,17 +78,19 @@ layout: default
 <section class="section" id="projets">
   <div class="section__inner">
     <p class="section__hop">03 · projets</p>
+    <div class="degrees">
     {% for pr in site.data.projects %}
     <article class="project">
       <p class="timeline__period">{{ pr.context }}</p>
       <h3 class="timeline__role">{% if pr.url and pr.url != "" %}<a href="{{ pr.url }}" target="_blank" rel="noopener">{{ pr.name }}</a>{% else %}{{ pr.name }}{% endif %}</h3>
       <p class="timeline__summary">{{ pr.summary }}</p>
-      <ul class="timeline__highlights">
+      {% if pr.highlights %}<ul class="timeline__highlights">
         {% for h in pr.highlights %}<li>{{ h }}</li>{% endfor %}
-      </ul>
+      </ul>{% endif %}
       <p class="tools">{% for t in pr.tools %}<span class="pill pill--sm">{{ t }}</span>{% endfor %}</p>
     </article>
     {% endfor %}
+    </div>
   </div>
 </section>
 
@@ -105,7 +107,7 @@ layout: default
       </div>
       {% endfor %}
       <div>
-        <h3 class="timeline__role">Certifications et formations</h3>
+        <h3 class="timeline__role">Certifications</h3>
         <ul class="skills__list">{% for c in site.data.education.certifications %}<li>{{ c }}</li>{% endfor %}</ul>
       </div>
       <div>
