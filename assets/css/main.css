@@ -110,7 +110,7 @@ ul { margin: 0; padding: 0; list-style: none; }
   box-shadow: 0 0 0 1px var(--border), 0 8px 24px rgba(0, 0, 0, 0.4);
   flex-shrink: 0;
 }
-.hero__intro { min-width: 0; }
+.hero__intro { min-width: 0; flex: 1 1 300px; }
 .hero__intro .hero__prompt { margin-bottom: 6px; }
 .hero__intro .hero__name { margin-bottom: 4px; }
 .hero__intro .hero__role { margin-bottom: 0; }
