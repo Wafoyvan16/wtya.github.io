@@ -5,10 +5,13 @@
   items: ["SIEM ELK", "OpenCTI, MITRE ATT&CK", "IoC et TTP", "OSINT, Shodan"]
 
 - category: "Réseau et systèmes"
-  items: ["Wireshark, Scapy", "pfSense, Fortinet, Sophos", "Active Directory, Entra ID", "Azure, AWS"]
+  items: ["Wireshark, Scapy", "pfSense, Fortinet, Sophos", "Active Directory, Entra ID", "Linux, Windows"]
 
 - category: "Développement et référentiels"
   items: ["Python, Bash, C, Go", "Ansible, Docker, GitLab CI", "Metasploit, Burp Suite", "ISO 27001, NIS2, NIST"]
 
 - category: "IA appliquée à la sécurité"
-  items: ["Reverse engineering assisté par IA (REA)", "Agents IA : Smolagents, LangGraph"]
+  items: ["Reverse engineering assisté par IA (REA)", "Agents IA : Smolagents, LangGraph, LlamaIndex"]
+
+- category: "Cloud et identités"
+  items: ["AWS, Azure, Oracle Cloud", "SSO, MFA, PAM", "SAML, OAuth, Kerberos", "LDAP, AWS IAM"]
